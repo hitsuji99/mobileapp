@@ -37,7 +37,8 @@ body{
     background-size: cover;
         /* https://developer.mozilla.org/ja/docs/Web/CSS/background-size */
         /* https://developer.mozilla.org/ja/docs/Web/CSS/background */
-    overflow: hidden;
+    overflow-x: hidden;
+    padding-bottom: 2.5em; /* フッターと重ならないように */
 }
 
 header, footer, h1, h2, h3, p, div, .container01, .filler01 {
@@ -151,11 +152,40 @@ a:hover{
 }
 
 /*****************************/
+/* 作品集の説明・個人開発     */
+/*****************************/
+.intro {
+    font-size: 0.9em;
+    color: whitesmoke;
+    text-shadow: 0 0 4px rgba(0, 0, 0, 0.8);
+}
+
+.feature {
+    margin: 0.5em auto;
+    padding: 0.6em;
+    max-width: 30em;
+    border-radius: 0.5em;
+    background-color: rgba(255, 255, 255, 0.85);
+    font-size: 0.85em;
+    line-height: 1.6;
+}
+
+.feature .tech {
+    font-weight: normal;
+    font-size: 0.9em;
+}
+
+.note {
+    font-size: 0.65em;
+    text-align: left;
+}
+
+/*****************************/
 /* フッター                   */
 /*****************************/
 footer> p {
-    position: absolute;/*←絶対位置*/
-    bottom: 5px; /*下に固定*/
+    position: fixed;/*←画面下に固定*/
+    bottom: 0;
     width: 100%;
     margin: 0px;
     padding: 1px;
